@@ -1,10 +1,11 @@
-form div, .rows {
+form div {
     display: flex;
     flex-direction: row;
     font-size: 16px;
     margin: 10px;
     justify-content: space-between;
     padding: 5px 30px;
+    width: 100%;
 }
 body {
     background-color: rgb(245, 195, 183);
