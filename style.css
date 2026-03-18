@@ -1,15 +1,16 @@
-form div {
+form div, .rows {
     display: flex;
     flex-direction: row;
     font-size: 16px;
     margin: 10px;
     justify-content: space-between;
-    width: 350px;
+    padding: 5px 30px;
 }
 body {
     background-color: rgb(245, 195, 183);
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;   
     margin: 100px; 
@@ -36,6 +37,10 @@ input {
     border: solid 3px;
     border-color: rgb(138, 184, 184);
 }
+.nums {
+    width: 100px;
+    margin: 0 10px;
+}
 select {
     width: 205px;
     height: 40px;
@@ -58,6 +63,9 @@ button {
     background-color: rgb(138, 184, 184);
     border-width: 0;
     border-radius: 10px;
-
+}
+.oper {
+    padding: 10px 40px;
+    margin: 0 10px;
 }
 
