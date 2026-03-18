@@ -1,9 +1,72 @@
-div {
+form div {
     display: flex;
     flex-direction: row;
     font-size: 16px;
+    margin: 10px;
+    justify-content: space-between;
+    padding: 5px 30px;
+    width: 100%;
 }
 body {
-    background-color: rgb(236, 206, 212);
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    background-color: rgb(245, 195, 183);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+    margin: 100px; 
 }
+form {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    background-color: azure;
+    padding: 20px;
+    border-radius: 20px;
+    border: solid 5px;
+    border-color: rgb(138, 184, 184);
+    align-items: center;
+}
+label {
+    margin-right: 10px;
+}
+input {
+    width: 190px;
+    height: 20px;
+    border-radius: 10px;
+    padding: 5px;
+    border: solid 3px;
+    border-color: rgb(138, 184, 184);
+}
+.nums {
+    width: 100px;
+    margin: 0 10px;
+}
+select {
+    width: 205px;
+    height: 40px;
+    padding: 5px;
+    border-radius: 10px;
+    border: solid 3px;
+    border-color: rgb(138, 184, 184);
+    background-color: white;
+}
+.cb input {
+    width: 30px;
+}
+.cb {
+    font-size: 12px; 
+    line-height: 20px;
+    text-align: center;
+}
+button {
+    padding: 10px;
+    background-color: rgb(138, 184, 184);
+    border-width: 0;
+    border-radius: 10px;
+}
+.oper {
+    padding: 10px 40px;
+    margin: 0 10px;
+}
+
